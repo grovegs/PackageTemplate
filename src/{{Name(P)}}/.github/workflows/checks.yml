@@ -1,4 +1,4 @@
-name: 📝 Format
+name: ✅ Checks
 
 on:
   push:
@@ -6,19 +6,18 @@ on:
       - main
       - develop
   pull_request:
-    branches:
-      - main
-      - develop
 
 permissions:
   contents: read
   packages: read
 
 jobs:
-  release:
-    uses: grovegs/workflows/.github/workflows/package-format.yml@v1.11.0
+  checks:
+    name: Check Package
+    uses: grovegs/workflows/.github/workflows/package-checks.yml@v2.1.0
     with:
       files: "**/*.{json,md}"
       dotnet-project: .
+      dotnet-test-project: tests/{{Author(P)}}.{{Name(P)}}.Tests
       global-json-file: global.json
       unity-package: src/{{Author(P)}}.{{Name(P)}}.Unity/Packages/com.{{Author(L)}}.{{Name(L)}}
