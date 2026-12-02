@@ -36,9 +36,8 @@ dotnet new package -na "Logger" -au "Grove Games" -g "grovegs" -de "High-perform
 MyPackage/
 ├── .github/
 │   ├── workflows/
-│   │   ├── format.yml
-│   │   ├── release.yml
-│   │   └── tests.yml
+│   │   ├── checks.yml
+│   │   └── release.yml
 │   ├── CODEOWNERS
 │   └── dependabot.yml
 ├── .vscode/
