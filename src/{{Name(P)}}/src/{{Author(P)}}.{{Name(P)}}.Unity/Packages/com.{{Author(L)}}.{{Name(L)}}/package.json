@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "displayName": "{{Author(P)}}.{{Name(P)}}",
   "description": "{{Description}}",
-  "unity": "2021.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/{{Github}}/{{Name(P)}}",
   "changelogUrl": "https://github.com/{{Github}}/{{Name(P)}}/releases",
   "licensesUrl": "https://github.com/{{Github}}/{{Name(P)}}/blob/main/LICENSE",
