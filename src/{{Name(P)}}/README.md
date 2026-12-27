@@ -1,11 +1,11 @@
 # {{Author(P)}}.{{Name(P)}}
 
+{{Description}}
+
 [![Build Status](https://github.com/{{Github}}/{{Name(P)}}/actions/workflows/release.yml/badge.svg)](https://github.com/{{Github}}/{{Name(P)}}/actions/workflows/release.yml)
 [![Checks](https://github.com/{{Github}}/{{Name(P)}}/actions/workflows/checks.yml/badge.svg)](https://github.com/{{Github}}/{{Name(P)}}/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/{{Author(P)}}.{{Name(P)}})](https://www.nuget.org/packages/{{Author(P)}}.{{Name(P)}})
 [![Latest Release](https://img.shields.io/github/v/release/{{Github}}/{{Name(P)}})](https://github.com/{{Github}}/{{Name(P)}}/releases/latest)
-
-{{Description}}
 
 ## Features
 

@@ -1,10 +1,10 @@
 # GroveGames.PackageTemplate
 
-[![Build Status](https://github.com/grovegs/PackageTemplate/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/PackageTemplate/actions/workflows/release.yml)
-[![Latest Release](https://img.shields.io/github/v/release/grovegs/PackageTemplate)](https://github.com/grovegs/PackageTemplate/releases/latest)
-[![NuGet](https://img.shields.io/nuget/v/GroveGames.PackageTemplate)](https://www.nuget.org/packages/GroveGames.PackageTemplate)
+A `dotnet new` template for C# packages that ship to NuGet, Unity and Godot from one repository.
 
-A versatile .NET template for creating NuGet packages with Unity and Godot platform integrations.
+[![Build Status](https://github.com/grovegs/PackageTemplate/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/PackageTemplate/actions/workflows/release.yml)
+[![NuGet](https://img.shields.io/nuget/v/GroveGames.PackageTemplate)](https://www.nuget.org/packages/GroveGames.PackageTemplate)
+[![Latest Release](https://img.shields.io/github/v/release/grovegs/PackageTemplate)](https://github.com/grovegs/PackageTemplate/releases/latest)
 
 ## Installation
 
@@ -22,13 +22,13 @@ dotnet new package -na "Logger" -au "Grove Games" -g "grovegs" -de "High-perform
 
 ## Parameters
 
-| Parameter  | Required | Default | Description                                             |
-| ---------- | -------- | ------- | ------------------------------------------------------- |
-| `-na`      | Yes      | -       | Name of the package                                     |
-| `-au`      | Yes      | -       | Author of the package                                   |
-| `-g`       | Yes      | -       | GitHub username                                         |
-| `-de`      | No       | -       | Package description                                     |
-| `-ta`      | No       | -       | Semicolon-separated tags                                |
+| Parameter | Required | Default | Description              |
+| --------- | -------- | ------- | ------------------------ |
+| `-na`     | Yes      | -       | Name of the package      |
+| `-au`     | Yes      | -       | Author of the package    |
+| `-g`      | Yes      | -       | GitHub username          |
+| `-de`     | No       | -       | Package description      |
+| `-ta`     | No       | -       | Semicolon-separated tags |
 
 ## Generated Structure
 
@@ -74,7 +74,7 @@ MyPackage/
 - **Multi-platform**: .NET Core (NuGet), Unity, and Godot support included
 - **Multi-targeting**: `net10.0`, `net9.0`, `net8.0`, and `netstandard2.1`
 - **Native AOT**: Full AOT compatibility for .NET 8.0+
-- **Modern C#**: Comprehensive .editorconfig with detailed code style rules
+- **Modern C#**: .editorconfig with our code style
 - **Polyfills**: Backward compatibility layer for netstandard2.1
 - **CI/CD**: Reusable GitHub workflows from `grovegs/workflows`
 - **Testing**: Sandbox applications for each platform (Console, Benchmark, Unity, Godot)
