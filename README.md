@@ -81,6 +81,12 @@ MyPackage/
 - **AI-Ready**: CLAUDE.md for AI-assisted development
 - **Modern tooling**: .slnx solution format and Unity C# 10 support
 
+## Contributing
+
+Contributions are welcome. Please read the [contribution guide](https://github.com/grovegs/.github/blob/main/CONTRIBUTING.md) first.
+
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+Copyright © Grove Games. GroveGames.PackageTemplate is open source under the [MIT license](LICENSE).
+
+[![Grove Games](https://raw.githubusercontent.com/grovegs/.github/main/images/grove-games.svg)](https://grove.gs)
