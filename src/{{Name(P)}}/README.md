@@ -9,47 +9,66 @@
 
 ## Features
 
-- Feature 1
-- Feature 2
-- Feature 3
+- One short line per feature, in plain words
+- Say what the reader gets, not which types exist
+- Five to seven lines are enough
 
-## .NET
+## Requirements
 
-### Installation
+| Platform | Needs                                                                               |
+| -------- | ----------------------------------------------------------------------------------- |
+| .NET     | .NET 8 or newer, or a runtime that supports .NET Standard 2.1                       |
+| Unity    | Unity 6.7 or newer and [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity) |
+| Godot    | The .NET version of Godot 4                                                         |
+
+## Installation
+
+### .NET
 
 ```bash
 dotnet add package {{Author(P)}}.{{Name(P)}}
 ```
 
-### Usage
+### Unity
+
+1. In Window > NuGet > Manage NuGet Packages, search for `{{Author(P)}}.{{Name(P)}}` and install it.
+
+2. Add this line to `dependencies` in `Packages/manifest.json`:
+
+    ```json
+    "com.{{Author(L)}}.{{Name(L)}}": "https://github.com/{{Github}}/{{Name(P)}}.git?path=src/{{Author(P)}}.{{Name(P)}}.Unity/Packages/com.{{Author(L)}}.{{Name(L)}}"
+    ```
+
+3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
+
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
+
+### Godot
+
+1. Install the NuGet package:
+
+    ```bash
+    dotnet add package {{Author(P)}}.{{Name(P)}}
+    ```
+
+2. Download the addon from the [latest release](https://github.com/{{Github}}/{{Name(P)}}/releases/latest) and extract it to your project's `addons/` folder.
+
+3. Enable the plugin in Project > Project Settings > Plugins.
+
+## Quick Start
 
 ```csharp
 using {{Author(P)}}.{{Name(P)}};
 
-// Your code here
+// The smallest example that does something useful
 ```
 
-## Unity
+## Usage
 
-### Installation
-
-1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `{{Author(P)}}.{{Name(P)}}` and install
-
-2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/{{Github}}/{{Name(P)}}.git?path=src/{{Author(P)}}.{{Name(P)}}.Unity/Packages/com.{{Author(L)}}.{{Name(L)}}`
-
-3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
-
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
-
-### Usage
+### Unity
 
 ```csharp
 using {{Author(P)}}.{{Name(P)}}.Unity;
@@ -57,20 +76,7 @@ using {{Author(P)}}.{{Name(P)}}.Unity;
 // Your code here
 ```
 
-## Godot
-
-### Installation
-
-1. Install the NuGet package:
-   ```bash
-   dotnet add package {{Author(P)}}.{{Name(P)}}.Godot
-   ```
-
-2. Download the addon from the [latest release](https://github.com/{{Github}}/{{Name(P)}}/releases/latest) and extract to your project's `addons/` folder.
-
-3. Enable the plugin in Project > Project Settings > Plugins.
-
-### Usage
+### Godot
 
 ```csharp
 using {{Author(P)}}.{{Name(P)}}.Godot;
@@ -78,17 +84,17 @@ using {{Author(P)}}.{{Name(P)}}.Godot;
 // Your code here
 ```
 
+## Agent Skills
+
+The package ships an agent skill, `{{Author(L)}}-{{Name(L)}}`, with the rules for game code that uses it.
+
+- **Unity:** the package's `Skills~` folder.
+- **Godot:** the addon's `skills` folder.
+- **.NET:** `skills/{{Author(L)}}-{{Name(L)}}/SKILL.md` in the NuGet package.
+
 ## Development
 
-### Project Structure
-
-- `src/{{Author(P)}}.{{Name(P)}}/` - Core .NET library (`net10.0`, `netstandard2.1`)
-- `src/{{Author(P)}}.{{Name(P)}}.Unity/` - Unity package
-- `src/{{Author(P)}}.{{Name(P)}}.Godot/` - Godot addon
-- `tests/` - xUnit tests
-- `sandbox/` - Sample applications for testing
-
-### Commands
+Building needs the .NET 10 SDK.
 
 ```bash
 dotnet build                        # Build all projects
@@ -97,9 +103,11 @@ dotnet test                         # Run tests
 dotnet pack -c Release              # Create NuGet packages
 ```
 
-### Requirements
-
-- .NET 10.0 SDK
+- `src/{{Author(P)}}.{{Name(P)}}/` - Core .NET library (`net10.0`, `net9.0`, `net8.0`, `netstandard2.1`)
+- `src/{{Author(P)}}.{{Name(P)}}.Unity/` - Unity package
+- `src/{{Author(P)}}.{{Name(P)}}.Godot/` - Godot addon
+- `tests/` - xUnit tests
+- `sandbox/` - Sample applications for testing
 
 ## Contributing
 
